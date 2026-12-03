@@ -39,7 +39,7 @@ In both projects, my work involves **theoretical derivations**, **numerical comp
 
 # 🧱 Internship
 [Institute of Automation, Chinese Academy of Sciences](http://english.ia.cas.cn/), July–September 2024
-- Developed a model with the PaddleScience framework. [VelocityGAN](https://paddlescience-docs.readthedocs.io/zh-cn/latest/zh/examples/velocity_gan/)
+- Developed a model with the PaddleScience framework. [VelocityGAN](https://paddlescience-docs.readthedocs.io/zh-cn/latest/examples/velocity_gan/)
 
 # 🧠 Academic Activities
 [First Training Course on Neural Modeling and Programming](https://github.com/brainpy/1st-neural-modeling-and-programming-course), August 23-29, 2023, Online.
